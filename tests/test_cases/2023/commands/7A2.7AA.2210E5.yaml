@@ -4,5 +4,5 @@ test_cases:
     LEGACY_ODO_7A2_10E5: 118174
   response: 7AA056210E5E6CF
 - expected_values:
-    LEGACY_ODO_7A2_10E5: 118204
-  response: 7AA056210E5E6DE
+    LEGACY_ODO_7A2_10E5: 118212
+  response: 7AA056210E5E6E2

@@ -4,29 +4,5 @@ test_cases:
     LEGACY_OCV_DUTY_RIGHT: 12.54902
   response: 7AA046210B620
 - expected_values:
-    LEGACY_OCV_DUTY_RIGHT: 12.94118
-  response: 7AA046210B621
-- expected_values:
-    LEGACY_OCV_DUTY_RIGHT: 52.54902
-  response: 7AA046210B686
-- expected_values:
-    LEGACY_OCV_DUTY_RIGHT: 53.33333
-  response: 7AA046210B688
-- expected_values:
-    LEGACY_OCV_DUTY_RIGHT: 53.72549
-  response: 7AA046210B689
-- expected_values:
-    LEGACY_OCV_DUTY_RIGHT: 54.11765
-  response: 7AA046210B68A
-- expected_values:
-    LEGACY_OCV_DUTY_RIGHT: 54.5098
-  response: 7AA046210B68B
-- expected_values:
-    LEGACY_OCV_DUTY_RIGHT: 54.90196
-  response: 7AA046210B68C
-- expected_values:
-    LEGACY_OCV_DUTY_RIGHT: 55.68627
-  response: 7AA046210B68E
-- expected_values:
     LEGACY_OCV_DUTY_RIGHT: 56.47059
   response: 7AA046210B690

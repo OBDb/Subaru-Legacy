@@ -1,8 +1,8 @@
 command_id: 7A3.7AB.2210D2
 test_cases:
 - expected_values:
-    LEGACY_CVT_T: 51
-  response: 7AB046210D265
+    LEGACY_CVT_T: 18
+  response: 7AB046210D244
 - expected_values:
     LEGACY_CVT_T: 77
   response: 7AB046210D27F

@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     LEGACY_TARGET_ENGINE_SPEED: 750
   response: 7AA056211210BB8
+- expected_values:
+    LEGACY_TARGET_ENGINE_SPEED: 780
+  response: 7AA056211210C30
+- expected_values:
+    LEGACY_TARGET_ENGINE_SPEED: 786.75
+  response: 7AA056211210C4B
+- expected_values:
+    LEGACY_TARGET_ENGINE_SPEED: 850
+  response: 7AA056211210D48
+- expected_values:
+    LEGACY_TARGET_ENGINE_SPEED: 900
+  response: 7AA056211210E10
+- expected_values:
+    LEGACY_TARGET_ENGINE_SPEED: 1800
+  response: 7AA056211211C20

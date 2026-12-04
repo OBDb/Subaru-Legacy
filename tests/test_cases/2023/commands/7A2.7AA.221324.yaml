@@ -19,5 +19,14 @@ test_cases:
     LEGACY_REMAINING_BAT_CAPACITY: 99.1
   response: 7AA0562132403DF
 - expected_values:
+    LEGACY_REMAINING_BAT_CAPACITY: 99.2
+  response: 7AA0562132403E0
+- expected_values:
+    LEGACY_REMAINING_BAT_CAPACITY: 99.3
+  response: 7AA0562132403E1
+- expected_values:
+    LEGACY_REMAINING_BAT_CAPACITY: 99.4
+  response: 7AA0562132403E2
+- expected_values:
     LEGACY_REMAINING_BAT_CAPACITY: 100
   response: 7AA0562132403E8

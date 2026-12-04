@@ -1,14 +1,11 @@
 command_id: 7B0.7B8.221026|t=64,fc=1
 test_cases:
 - expected_values:
-    LEGACY_RR_VSS: 3.20625
-  response: 7B8056210260039
+    LEGACY_RR_VSS: 0
+  response: 7B8056210260000
 - expected_values:
     LEGACY_RR_VSS: 71.4375
   response: 7B80562102604F6
 - expected_values:
-    LEGACY_RR_VSS: 72.50625
-  response: 7B8056210260509
-- expected_values:
-    LEGACY_RR_VSS: 88.03125
-  response: 7B805621026061D
+    LEGACY_RR_VSS: 87.3
+  response: 7B8056210260610
