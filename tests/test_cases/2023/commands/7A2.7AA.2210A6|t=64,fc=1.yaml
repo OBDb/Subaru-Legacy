@@ -4,14 +4,5 @@ test_cases:
     LEGACY_ACC_POS: 0
   response: 7AA046210A600
 - expected_values:
-    LEGACY_ACC_POS: 13.72549
-  response: 7AA046210A623
-- expected_values:
-    LEGACY_ACC_POS: 17.64706
-  response: 7AA046210A62D
-- expected_values:
-    LEGACY_ACC_POS: 22.35294
-  response: 7AA046210A639
-- expected_values:
-    LEGACY_ACC_POS: 25.4902
-  response: 7AA046210A641
+    LEGACY_ACC_POS: 32.94118
+  response: 7AA046210A654

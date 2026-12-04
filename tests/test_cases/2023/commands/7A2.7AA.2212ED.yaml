@@ -1,11 +1,11 @@
 command_id: 7A2.7AA.2212ED
 test_cases:
 - expected_values:
-    LEGACY_MAF_AVG: 2.99
-  response: 7AA056212ED012B
+    LEGACY_MAF_AVG: 2.9
+  response: 7AA056212ED0122
 - expected_values:
-    LEGACY_MAF_AVG: 5.4
-  response: 7AA056212ED021C
+    LEGACY_MAF_AVG: 5.32
+  response: 7AA056212ED0214
 - expected_values:
     LEGACY_MAF_AVG: 10.14
   response: 7AA056212ED03F6

@@ -1,8 +1,8 @@
 command_id: 7A3.7AB.22113C
 test_cases:
 - expected_values:
-    LEGACY_SECONDARY_ACTUAL_CURRENT: 753
-  response: 7AB0562113C02F1
+    LEGACY_SECONDARY_ACTUAL_CURRENT: 468
+  response: 7AB0562113C01D4
 - expected_values:
     LEGACY_SECONDARY_ACTUAL_CURRENT: 766
   response: 7AB0562113C02FE

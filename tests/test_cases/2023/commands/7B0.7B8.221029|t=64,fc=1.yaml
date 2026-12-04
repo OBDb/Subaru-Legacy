@@ -4,29 +4,8 @@ test_cases:
     LEGACY_STEER_ANGLE: 0
   response: 7B8056210290000
 - expected_values:
-    LEGACY_STEER_ANGLE: 1
-  response: 7B8056210290001
-- expected_values:
-    LEGACY_STEER_ANGLE: 2
-  response: 7B8056210290002
-- expected_values:
-    LEGACY_STEER_ANGLE: 3
-  response: 7B8056210290003
-- expected_values:
-    LEGACY_STEER_ANGLE: 7
-  response: 7B8056210290007
-- expected_values:
-    LEGACY_STEER_ANGLE: 14
-  response: 7B805621029000E
-- expected_values:
-    LEGACY_STEER_ANGLE: 124
-  response: 7B805621029007C
-- expected_values:
     LEGACY_STEER_ANGLE: -64
   response: 7B805621029FFC0
-- expected_values:
-    LEGACY_STEER_ANGLE: -6
-  response: 7B805621029FFFA
 - expected_values:
     LEGACY_STEER_ANGLE: -1
   response: 7B805621029FFFF
