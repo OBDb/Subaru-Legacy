@@ -1,0 +1,8 @@
+command_id: 7A2.7AA.2210EF
+test_cases:
+- expected_values:
+    LEGACY_EXHAUST_OCV_DUTY_LEFT: 42.7451
+  response: 7AA046210EF6D
+- expected_values:
+    LEGACY_EXHAUST_OCV_DUTY_LEFT: 57.2549
+  response: 7AA046210EF92

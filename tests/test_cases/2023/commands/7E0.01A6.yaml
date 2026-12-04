@@ -1,0 +1,11 @@
+command_id: 7E0.01A6
+test_cases:
+- expected_values:
+    ODO: 118416.6
+  response: 7E80641A6001211A6
+- expected_values:
+    ODO: 118425.2
+  response: 7E80641A6001211FC
+- expected_values:
+    ODO: 118426
+  response: 7E80641A600121204

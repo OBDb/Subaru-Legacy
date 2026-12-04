@@ -1,0 +1,8 @@
+command_id: 7A2.7AA.2210E5
+test_cases:
+- expected_values:
+    LEGACY_ODO_7A2_10E5: 118174
+  response: 7AA056210E5E6CF
+- expected_values:
+    LEGACY_ODO_7A2_10E5: 118204
+  response: 7AA056210E5E6DE

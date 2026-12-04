@@ -1,0 +1,8 @@
+command_id: 7A2.7AA.2210B7
+test_cases:
+- expected_values:
+    LEGACY_OCV_DUTY_LEFT: 13.33333
+  response: 7AA046210B722
+- expected_values:
+    LEGACY_OCV_DUTY_LEFT: 58.82353
+  response: 7AA046210B796

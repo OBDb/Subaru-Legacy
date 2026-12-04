@@ -1,0 +1,14 @@
+command_id: 7A3.7AB.221146
+test_cases:
+- expected_values:
+    LEGACY_PRIMARY_PULLEY_SPEED: 1189
+  response: 7AB0562114604A5
+- expected_values:
+    LEGACY_PRIMARY_PULLEY_SPEED: 1790
+  response: 7AB0562114606FE
+- expected_values:
+    LEGACY_PRIMARY_PULLEY_SPEED: 1801
+  response: 7AB056211460709
+- expected_values:
+    LEGACY_PRIMARY_PULLEY_SPEED: 2531
+  response: 7AB0562114609E3

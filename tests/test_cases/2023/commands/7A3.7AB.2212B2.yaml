@@ -1,0 +1,8 @@
+command_id: 7A3.7AB.2212B2
+test_cases:
+- expected_values:
+    LEGACY_LIN_SOLENOID_ACTUAL_CURRENT: 757
+  response: 7AB056212B202F5
+- expected_values:
+    LEGACY_LIN_SOLENOID_ACTUAL_CURRENT: 774
+  response: 7AB056212B20306

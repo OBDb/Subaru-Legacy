@@ -1,0 +1,23 @@
+command_id: 7A2.7AA.221324
+test_cases:
+- expected_values:
+    LEGACY_REMAINING_BAT_CAPACITY: 98.6
+  response: 7AA0562132403DA
+- expected_values:
+    LEGACY_REMAINING_BAT_CAPACITY: 98.7
+  response: 7AA0562132403DB
+- expected_values:
+    LEGACY_REMAINING_BAT_CAPACITY: 98.8
+  response: 7AA0562132403DC
+- expected_values:
+    LEGACY_REMAINING_BAT_CAPACITY: 98.9
+  response: 7AA0562132403DD
+- expected_values:
+    LEGACY_REMAINING_BAT_CAPACITY: 99
+  response: 7AA0562132403DE
+- expected_values:
+    LEGACY_REMAINING_BAT_CAPACITY: 99.1
+  response: 7AA0562132403DF
+- expected_values:
+    LEGACY_REMAINING_BAT_CAPACITY: 100
+  response: 7AA0562132403E8
