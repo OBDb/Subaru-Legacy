@@ -1,0 +1,11 @@
+command_id: 7A3.7AB.22113B
+test_cases:
+- expected_values:
+    LEGACY_SECONDARY_SET_CURRENT: 753
+  response: 7AB0562113B02F1
+- expected_values:
+    LEGACY_SECONDARY_SET_CURRENT: 763
+  response: 7AB0562113B02FB
+- expected_values:
+    LEGACY_SECONDARY_SET_CURRENT: 771
+  response: 7AB0562113B0303

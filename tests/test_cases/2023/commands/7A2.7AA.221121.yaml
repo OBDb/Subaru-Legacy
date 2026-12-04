@@ -1,0 +1,5 @@
+command_id: 7A2.7AA.221121
+test_cases:
+- expected_values:
+    LEGACY_TARGET_ENGINE_SPEED: 750
+  response: 7AA056211210BB8

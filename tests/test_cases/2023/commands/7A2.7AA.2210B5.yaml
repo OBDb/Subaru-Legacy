@@ -1,0 +1,8 @@
+command_id: 7A2.7AA.2210B5
+test_cases:
+- expected_values:
+    LEGACY_INTAKE_VVT_ADVANCE_LEFT: -17
+  response: 7AA046210B521
+- expected_values:
+    LEGACY_INTAKE_VVT_ADVANCE_LEFT: 16
+  response: 7AA046210B542

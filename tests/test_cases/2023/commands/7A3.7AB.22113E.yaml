@@ -1,0 +1,11 @@
+command_id: 7A3.7AB.22113E
+test_cases:
+- expected_values:
+    LEGACY_ACTUAL_GEAR_RATIO: 0.36719
+  response: 7AB0562113E005E
+- expected_values:
+    LEGACY_ACTUAL_GEAR_RATIO: 0.62892
+  response: 7AB0562113E00A1
+- expected_values:
+    LEGACY_ACTUAL_GEAR_RATIO: 1.09767
+  response: 7AB0562113E0119

@@ -1,0 +1,8 @@
+command_id: 7A2.7AA.221315
+test_cases:
+- expected_values:
+    LEGACY_MONITOR_2: 767.5
+  response: 7AA056213150BFE
+- expected_values:
+    LEGACY_MONITOR_2: 1984.25
+  response: 7AA056213151F01
