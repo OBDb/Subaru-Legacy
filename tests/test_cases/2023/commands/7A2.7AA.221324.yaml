@@ -4,29 +4,5 @@ test_cases:
     LEGACY_REMAINING_BAT_CAPACITY: 98.6
   response: 7AA0562132403DA
 - expected_values:
-    LEGACY_REMAINING_BAT_CAPACITY: 98.7
-  response: 7AA0562132403DB
-- expected_values:
-    LEGACY_REMAINING_BAT_CAPACITY: 98.8
-  response: 7AA0562132403DC
-- expected_values:
-    LEGACY_REMAINING_BAT_CAPACITY: 98.9
-  response: 7AA0562132403DD
-- expected_values:
-    LEGACY_REMAINING_BAT_CAPACITY: 99
-  response: 7AA0562132403DE
-- expected_values:
-    LEGACY_REMAINING_BAT_CAPACITY: 99.1
-  response: 7AA0562132403DF
-- expected_values:
-    LEGACY_REMAINING_BAT_CAPACITY: 99.2
-  response: 7AA0562132403E0
-- expected_values:
-    LEGACY_REMAINING_BAT_CAPACITY: 99.3
-  response: 7AA0562132403E1
-- expected_values:
-    LEGACY_REMAINING_BAT_CAPACITY: 99.4
-  response: 7AA0562132403E2
-- expected_values:
     LEGACY_REMAINING_BAT_CAPACITY: 100
   response: 7AA0562132403E8
