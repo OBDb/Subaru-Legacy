@@ -7,6 +7,12 @@ test_cases:
     LEGACY_TP_RR: 28.2
   response: 75B076210228B948D8C
 - expected_values:
+    LEGACY_TP_FL: 28
+    LEGACY_TP_FR: 32
+    LEGACY_TP_RL: 30
+    LEGACY_TP_RR: 28
+  response: 75B076210228CA08C96
+- expected_values:
     LEGACY_TP_FL: 28.2
     LEGACY_TP_FR: 29.8
     LEGACY_TP_RL: 27.8
