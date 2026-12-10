@@ -19,26 +19,20 @@ test_cases:
     LEGACY_TP_RR: 28
   response: 75B076210228C918C8B
 - expected_values:
-    LEGACY_TP_FL: 30.6
-    LEGACY_TP_FR: 32.2
-    LEGACY_TP_RL: 30.2
+    LEGACY_TP_FL: 31
+    LEGACY_TP_FR: 32.4
+    LEGACY_TP_RL: 31
     LEGACY_TP_RR: 30.6
-  response: 75B0762102299A19997
-- expected_values:
-    LEGACY_TP_FL: 30.6
-    LEGACY_TP_FR: 32.6
-    LEGACY_TP_RL: 30.6
-    LEGACY_TP_RR: 30.2
-  response: 75B0762102299A39799
-- expected_values:
-    LEGACY_TP_FL: 30.8
-    LEGACY_TP_FR: 33
-    LEGACY_TP_RL: 30.6
-    LEGACY_TP_RR: 30.6
-  response: 75B076210229AA59999
+  response: 75B076210229BA2999B
 - expected_values:
     LEGACY_TP_FL: 31
-    LEGACY_TP_FR: 32.6
-    LEGACY_TP_RL: 30.6
-    LEGACY_TP_RR: 30.2
-  response: 75B076210229BA39799
+    LEGACY_TP_FR: 33.2
+    LEGACY_TP_RL: 31
+    LEGACY_TP_RR: 31.2
+  response: 75B076210229BA69C9B
+- expected_values:
+    LEGACY_TP_FL: 31.2
+    LEGACY_TP_FR: 32.8
+    LEGACY_TP_RL: 30.8
+    LEGACY_TP_RR: 30.6
+  response: 75B076210229CA4999A
