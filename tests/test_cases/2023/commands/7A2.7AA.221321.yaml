@@ -1,8 +1,8 @@
 command_id: 7A2.7AA.221321
 test_cases:
 - expected_values:
-    LEGACY_BAT_TERMINAL_VOLTAGE: 11.837
-  response: 7AA056213212E3D
+    LEGACY_BAT_TERMINAL_VOLTAGE: 10.646
+  response: 7AA056213212996
 - expected_values:
     LEGACY_BAT_TERMINAL_VOLTAGE: 14.335
   response: 7AA0562132137FF
