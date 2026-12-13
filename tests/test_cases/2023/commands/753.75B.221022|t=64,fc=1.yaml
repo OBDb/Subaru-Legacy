@@ -3,15 +3,15 @@ test_cases:
 - expected_values:
     LEGACY_TP_FL: 27.6
     LEGACY_TP_FR: 29.2
+    LEGACY_TP_RL: 27.4
+    LEGACY_TP_RR: 27.4
+  response: 75B076210228A928989
+- expected_values:
+    LEGACY_TP_FL: 27.6
+    LEGACY_TP_FR: 29.2
     LEGACY_TP_RL: 27.2
     LEGACY_TP_RR: 27.8
   response: 75B076210228A928B88
-- expected_values:
-    LEGACY_TP_FL: 27.8
-    LEGACY_TP_FR: 29.4
-    LEGACY_TP_RL: 27.4
-    LEGACY_TP_RR: 27.6
-  response: 75B076210228B938A89
 - expected_values:
     LEGACY_TP_FL: 28
     LEGACY_TP_FR: 29
