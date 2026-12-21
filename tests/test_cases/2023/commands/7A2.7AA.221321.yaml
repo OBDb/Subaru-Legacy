@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     LEGACY_BAT_TERMINAL_VOLTAGE: 14.336
   response: 7AA056213213800
+- expected_values:
+    LEGACY_BAT_TERMINAL_VOLTAGE: 14.592
+  response: 7AA056213213900
