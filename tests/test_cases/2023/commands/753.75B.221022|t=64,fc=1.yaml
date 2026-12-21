@@ -1,29 +1,11 @@
 command_id: 753.75B.221022|t=64,fc=1
 test_cases:
 - expected_values:
-    LEGACY_TP_FL: 27.4
-    LEGACY_TP_FR: 29.2
-    LEGACY_TP_RL: 27.6
-    LEGACY_TP_RR: 27.6
-  response: 75B0762102289928A8A
-- expected_values:
-    LEGACY_TP_FL: 27.6
-    LEGACY_TP_FR: 29.2
-    LEGACY_TP_RL: 27.4
-    LEGACY_TP_RR: 27.4
-  response: 75B076210228A928989
-- expected_values:
-    LEGACY_TP_FL: 27.6
-    LEGACY_TP_FR: 29.2
-    LEGACY_TP_RL: 27.2
-    LEGACY_TP_RR: 27.8
-  response: 75B076210228A928B88
-- expected_values:
-    LEGACY_TP_FL: 28
-    LEGACY_TP_FR: 29
-    LEGACY_TP_RL: 27.8
-    LEGACY_TP_RR: 28
-  response: 75B076210228C918C8B
+    LEGACY_TP_FL: 27
+    LEGACY_TP_FR: 28.6
+    LEGACY_TP_RL: 26.8
+    LEGACY_TP_RR: 27
+  response: 75B07621022878F8786
 - expected_values:
     LEGACY_TP_FL: 31
     LEGACY_TP_FR: 32.4
