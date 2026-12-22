@@ -1,6 +1,12 @@
 command_id: 753.75B.221022|t=64,fc=1
 test_cases:
 - expected_values:
+    LEGACY_TP_FL: 26.8
+    LEGACY_TP_FR: 28.8
+    LEGACY_TP_RL: 27.2
+    LEGACY_TP_RR: 26.8
+  response: 75B0762102286908688
+- expected_values:
     LEGACY_TP_FL: 27
     LEGACY_TP_FR: 28.6
     LEGACY_TP_RL: 26.8
